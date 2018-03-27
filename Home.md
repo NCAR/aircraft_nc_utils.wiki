@@ -1,0 +1,13 @@
+Welcome to the aircraft_nc_utils wiki!
+
+### Documentation ###
+
+Documentation is available on a per-program basis.
+
+asc2cdf - The users manual can be found online at https://www.eol.ucar.edu/raf/Software/asc2cdf.html.
+
+### Environment ###
+
+The aircraft NC utilities are written in C. They require **netCDF** library 3.0 or later.
+
+The utilities build and run on any Unix/Linux operating system, including Mac OS X.
