@@ -19,6 +19,5 @@ To compile this code for your platform:
 * git clone --recursive http://github.com/ncar/aircraft_nc_utils
 * cd aircraft_nc_utils
 * scons install --site-dir=vardb/site_scons
-(If you get the error: fatal error: 'raf/vardb.h' file not found, copy vardb/lib/vardb.h* to vardb/raf)
 
 Tool will be installed in aircraft_nc_utils/bin
