@@ -12,10 +12,12 @@ The aircraft NC utilities are written in C. They require **netCDF** library 3.0 
 
 The utilities build and run on any Unix/Linux operating system, including Mac OS X.
 
+### Dependencies ###
+ * netcdf-cxx-devel (will pull in netcdf-cxx, netcdf-devel, and netcdf)
+
 ### Installation ###
 
 To compile this code for your platform:
-* install netCDF, if needed
 * git clone --recursive http://github.com/ncar/aircraft_nc_utils
 * cd aircraft_nc_utils
 * scons install --site-dir=vardb/site_scons
