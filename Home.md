@@ -20,7 +20,7 @@ The utilities build and run on any Unix/Linux operating system, including Mac OS
 ### Installation ###
 
 To compile this code for your platform:
-* git clone --recursive http://github.com/ncar/aircraft_nc_utils
+* git clone --recursive https://github.com/NCAR/aircraft_nc_utils
 * cd aircraft_nc_utils
 * scons install --site-dir=vardb/site_scons
 
